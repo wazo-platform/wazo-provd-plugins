@@ -140,14 +140,16 @@ class BaseSnomPgAssociator(BasePgAssociator):
 
 class BaseSnomPlugin(StandardPlugin):
     _ENCODING = 'UTF-8'
+    # 8.x firmware loads its languages from gui_lang.xml / web_lang.xml: the
+    # names below must match the name="..." attributes declared there.
     _LOCALE = {
         'de_DE': ('Deutsch', 'GER'),
         'en_US': ('English', 'USA'),
         'es_ES': ('Espanol', 'ESP'),
-        'fr_FR': ('Français', 'FRA'),
-        'fr_CA': ('Français', 'USA'),
+        'fr_FR': ('Francais', 'FRA'),
+        'fr_CA': ('Francais', 'USA'),
         'it_IT': ('Italiano', 'ITA'),
-        'nl_NL': ('Nederlands', 'NLD'),
+        'nl_NL': ('Dutch', 'NLD'),
     }
     _SIP_DTMF_MODE = {
         'RTP-in-band': 'off',
