@@ -14,6 +14,7 @@ from wazo_provd.tzinform import TimezoneNotFoundError
 
 from ..common import BaseYealinkHTTPDeviceInfoExtractor, BaseYealinkPgAssociator
 
+
 class TestInfoExtraction:
     http_info_extractor: BaseYealinkHTTPDeviceInfoExtractor
 
@@ -224,7 +225,7 @@ class TestPlugin:
         )
 
     def test_sip_lines(self, v88_plugin):
-        raw_config = {
+        raw_config: dict[str, Any] = {
             'sip_dtmf_mode': 'SIP-INFO',
             'exten_voicemail': '*98',
             'sip_proxy_ip': '1.1.1.1',
