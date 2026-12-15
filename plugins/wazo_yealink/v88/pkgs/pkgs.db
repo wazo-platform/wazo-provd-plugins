@@ -1,0 +1,197 @@
+[pkg_W70B-fw]
+description: Firmware for Yealink W70B
+description_fr: Micrologiciel pour Yealink W70B
+version: 146.88.0.10
+files: W70B-fw
+install: yealink-fw
+
+[pkg_W75B-fw]
+description: Firmware for Yealink W75B
+description_fr: Micrologiciel pour Yealink W75B
+version: 175.88.0.25
+files: W75B-fw
+install: yealink-fw
+
+[pkg_W75DM-fw]
+description: Firmware for Yealink W75DM
+description_fr: Micrologiciel pour Yealink W75DM
+version: 175.88.0.25
+files: W75DM-fw
+install: yealink-fw
+
+[pkg_W80B-fw]
+description: Firmware for Yealink W80B
+description_fr: Micrologiciel pour Yealink W80B
+version: 103.88.0.25
+files: W80B-fw
+install: yealink-fw
+
+[pkg_W80DM-fw]
+description: Firmware for Yealink W80DM
+description_fr: Micrologiciel pour Yealink W80DM
+version: 103.88.0.25
+files: W80DM-fw
+install: yealink-fw
+
+[pkg_W90B-fw]
+description: Firmware for Yealink W90B
+description_fr: Micrologiciel pour Yealink W90B
+version: 130.88.0.25
+files: W90B-fw
+install: yealink-fw
+
+[pkg_W90DM-fw]
+description: Firmware for Yealink W90DM
+description_fr: Micrologiciel pour Yealink W90DM
+version: 130.88.0.25
+files: W90DM-fw
+install: yealink-fw
+
+[pkg_W56H-fw]
+description: Firmware for Yealink W56H handset
+description_fr: Micrologiciel pour le combiné Yealink W56H
+version: 61.88.0.15
+files: W56H-fw
+install: yealink-fw
+
+[pkg_W57R-fw]
+description: Firmware for Yealink W57R handset
+description_fr: Micrologiciel pour le combiné Yealink W57R
+version: 118.88.0.15
+files: W57R-fw
+install: yealink-fw
+
+[pkg_W59R-fw]
+description: Firmware for Yealink W59R handset
+description_fr: Micrologiciel pour le combiné Yealink W59R
+version: 115.88.0.15
+files: W59R-fw
+install: yealink-fw
+
+[pkg_W59R_PRO-fw]
+description: Firmware for Yealink W59R Pro handset
+description_fr: Micrologiciel pour le combiné Yealink W59R Pro
+version: 121.88.0.15
+files: W59R_PRO-fw
+install: yealink-fw
+
+[pkg_W71H-fw]
+description: Firmware for Yealink W71H handset
+description_fr: Micrologiciel pour le combiné Yealink W71H
+version: 120.88.0.15
+files: W71H-fw
+install: yealink-fw
+
+[pkg_W73H-fw]
+description: Firmware for Yealink W73H handset
+description_fr: Micrologiciel pour le combiné Yealink W73H
+version: 116.88.0.15
+files: W73H-fw
+install: yealink-fw
+
+[pkg_W74H-fw]
+description: Firmware for Yealink W74H handset
+description_fr: Micrologiciel pour le combiné Yealink W74H
+version: 119.88.0.15
+files: W74H-fw
+install: yealink-fw
+
+[pkg_W78H-fw]
+description: Firmware for Yealink W78H handset
+description_fr: Micrologiciel pour le combiné Yealink W78H
+version: 16.88.0.15
+files: W78H-fw
+install: yealink-fw
+
+[install_yealink-fw]
+a-b: cp *.rom firmware/
+
+[file_W70B-fw]
+filename: W70B-146.88.0.10.rom
+url: http://provd.wazo.community/firmwares/yealink/W70B-146.88.0.10.rom
+size: 22552624
+sha1sum: 43b62458296960620409903a7d5ee9995e2ccdaa
+
+[file_W75B-fw]
+filename: W75B-175.88.0.25.rom
+url: http://provd.wazo.community/firmwares/yealink/W75B-175.88.0.25.rom
+size: 30044112
+sha1sum: 1ee5d7b7b87b5f3e50b55f15bf3f0249ca65ae95
+
+[file_W75DM-fw]
+filename: W75DM-175.88.0.25.rom
+url: http://provd.wazo.community/firmwares/yealink/W75DM-175.88.0.25.rom
+size: 48435312
+sha1sum: f9d00aa2267a65c4f08e7a22edd3ec0210375dec
+
+[file_W80B-fw]
+filename: W80B-103.88.0.25.rom
+url: http://provd.wazo.community/firmwares/yealink/W80B-103.88.0.25.rom
+size: 29281152
+sha1sum: 792b679b710b1b7c119c38e87f3f00a38979f643
+
+[file_W80DM-fw]
+filename: W80DM-103.88.0.25.rom
+url: http://provd.wazo.community/firmwares/yealink/W80DM-103.88.0.25.rom
+size: 47092432
+sha1sum: 222ba258a33ebe1d521d3cbf9658af61c6f62683
+
+[file_W90B-fw]
+filename: W90B-130.88.0.25.rom
+url: http://provd.wazo.community/firmwares/yealink/W90B-130.88.0.25.rom
+size: 29499248
+sha1sum: aa02833886a6abccbb69f3e4801422086a7ad23a
+
+[file_W90DM-fw]
+filename: W90DM-130.88.0.25.rom
+url: http://provd.wazo.community/firmwares/yealink/W90DM-130.88.0.25.rom
+size: 47535264
+sha1sum: 0887ce26876049ea84858ac9a84aa42eee2ea6bf
+
+[file_W56H-fw]
+filename: W56H-61.88.0.15.rom
+url: http://provd.wazo.community/firmwares/yealink/W56H-61.88.0.15.rom
+size: 4647648
+sha1sum: b0a4200af3034657c09768818765baaf0a8c3374
+
+[file_W57R-fw]
+filename: W57R-118.88.0.15.rom
+url: http://provd.wazo.community/firmwares/yealink/W57R-118.88.0.15.rom
+size: 3251152
+sha1sum: 02ae573eec118cbcfc94dcdaa162457c909ed065
+
+[file_W59R-fw]
+filename: W59R-115.88.0.15.rom
+url: http://provd.wazo.community/firmwares/yealink/W59R-115.88.0.15.rom
+size: 3477936
+sha1sum: 4ca0d43aace941429fc5188819ee5a95545ec3af
+
+[file_W59R_PRO-fw]
+filename: W59R_PRO-121.88.0.15.rom
+url: http://provd.wazo.community/firmwares/yealink/W59R_PRO-121.88.0.15.rom
+size: 3540976
+sha1sum: a54c46100d99830faef0597cb1ab1b81179a4a1f
+
+[file_W71H-fw]
+filename: W71H-120.88.0.15.rom
+url: http://provd.wazo.community/firmwares/yealink/W71H-120.88.0.15.rom
+size: 2394640
+sha1sum: 005e4fc3c9b90a5ca1f3ca37c526ca3d1b58d218
+
+[file_W73H-fw]
+filename: W73H-116.88.0.15.rom
+url: http://provd.wazo.community/firmwares/yealink/W73H-116.88.0.15.rom
+size: 3245312
+sha1sum: 00d0c589d84866fcccf939e747a475ea9935836a
+
+[file_W74H-fw]
+filename: W74H-119.88.0.15.rom
+url: http://provd.wazo.community/firmwares/yealink/W74H-119.88.0.15.rom
+size: 4780416
+sha1sum: faaeba8ffe5634132fbe38c4565aa2fe13f9b7a3
+
+[file_W78H-fw]
+filename: W78H-16.88.0.15.rom
+url: http://provd.wazo.community/firmwares/yealink/W78H-16.88.0.15.rom
+size: 10824112
+sha1sum: 506a263bfdff3e42af65b1a43083b04ca6279e38
