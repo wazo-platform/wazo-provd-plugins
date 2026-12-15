@@ -1,0 +1,81 @@
+{
+    "version": "0.1.0",
+    "description": "Plugin for Yealink DECT W70, W75, W80 and W90 series in version 88.",
+    "description_fr": "Greffon pour Yealink DECT séries W70, W75, W80 et W90 en version 88.",
+    "vendor": "Yealink",
+    "vendor.url": "http://www.yealink.com",
+    "vendor.description": "Companies choose Yealink for that enable their geographically dispersed workforces to communicate and collaborate more effectively and productively over distances. Through the service provided by Yealink, people connect and collaborate from their desktops, meeting rooms, class rooms, and mobile setting.",
+    "vendor.official": 1,
+    "capabilities": {
+        "Yealink, W70B, 146.88.0.10": {
+            "lines": 10,
+            "high_availability": true,
+            "function_keys": 0,
+            "expansion_modules": 0,
+            "switchboard": false,
+            "type": "dect",
+            "multicell": false,
+            "protocol": "sip"
+        },
+        "Yealink, W75B, 175.88.0.25": {
+            "lines": 20,
+            "high_availability": true,
+            "function_keys": 0,
+            "expansion_modules": 0,
+            "switchboard": false,
+            "type": "dect",
+            "multicell": true,
+            "protocol": "sip"
+        },
+        "Yealink, W75DM, 175.88.0.25": {
+            "lines": 20,
+            "high_availability": true,
+            "function_keys": 0,
+            "expansion_modules": 0,
+            "switchboard": false,
+            "type": "dect",
+            "multicell": true,
+            "protocol": "sip"
+        },
+        "Yealink, W80B, 103.88.0.25": {
+            "lines": 100,
+            "high_availability": true,
+            "function_keys": 0,
+            "expansion_modules": 0,
+            "switchboard": false,
+            "type": "dect",
+            "multicell": true,
+            "protocol": "sip"
+        },
+        "Yealink, W80DM, 103.88.0.25": {
+            "lines": 100,
+            "high_availability": true,
+            "function_keys": 0,
+            "expansion_modules": 0,
+            "switchboard": false,
+            "type": "dect",
+            "multicell": true,
+            "protocol": "sip"
+        },
+        "Yealink, W90B, 130.88.0.25": {
+            "lines": 250,
+            "high_availability": true,
+            "function_keys": 0,
+            "expansion_modules": 0,
+            "switchboard": false,
+            "type": "dect",
+            "multicell": true,
+            "protocol": "sip"
+        },
+        "Yealink, W90DM, 130.88.0.25": {
+            "lines": 250,
+            "high_availability": true,
+            "function_keys": 0,
+            "expansion_modules": 0,
+            "switchboard": false,
+            "type": "dect",
+            "multicell": true,
+            "protocol": "sip"
+        }
+    }
+}

@@ -1,5 +1,5 @@
 """
-Copyright 2013-2025 The Wazo Authors  (see the AUTHORS file)
+Copyright 2013-2026 The Wazo Authors  (see the AUTHORS file)
 SPDX-License-Identifier: GPL-3.0-or-later
 
 Depends on the following external programs:
@@ -75,3 +75,9 @@ def build_v86(path: str) -> None:
 def build_v87(path: str) -> None:
     check_call(['rsync', '-rlp', '--exclude', '.*', 'common/', path])
     check_call(['rsync', '-rlp', '--exclude', '.*', 'v87/', path])
+
+
+@target('v88', 'wazo-yealink-v88')
+def build_v88(path: str) -> None:
+    check_call(['rsync', '-rlp', '--exclude', '.*', 'common/', path])
+    check_call(['rsync', '-rlp', '--exclude', '.*', 'v88/', path])
