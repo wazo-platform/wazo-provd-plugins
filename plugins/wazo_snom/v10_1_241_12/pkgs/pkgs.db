@@ -1,0 +1,251 @@
+[pkg_140-fw]
+description: Firmware for Snom D140
+description_fr: Firmware pour Snom D140
+version: 10.1.241.12
+files: 140-fw
+install: snom-fw
+
+[pkg_150-fw]
+description: Firmware for Snom D150
+description_fr: Firmware pour Snom D150
+version: 10.1.241.12
+files: 150-fw
+install: snom-fw
+
+[pkg_335-fw]
+description: Firmware for Snom D335
+description_fr: Firmware pour Snom D335
+version: 10.1.241.12
+files: 335-fw 335-ramdisk
+install: snom-fw-ramdisk
+
+[pkg_385-fw]
+description: Firmware for Snom D385
+description_fr: Firmware pour Snom D385
+version: 10.1.241.12
+files: 385-fw 385-ramdisk
+install: snom-fw-ramdisk
+
+[pkg_713-fw]
+description: Firmware for Snom D713
+description_fr: Firmware pour Snom D713
+version: 10.1.241.12
+files: 713-fw
+install: snom-fw
+
+[pkg_715-fw]
+description: Firmware for Snom D715
+description_fr: Firmware pour Snom D715
+version: 10.1.241.12
+files: 715-fw 715-ramdisk
+install: snom-fw-ramdisk
+
+[pkg_717-fw]
+description: Firmware for Snom D717
+description_fr: Firmware pour Snom D717
+version: 10.1.241.12
+files: 717-fw 717-ramdisk
+install: snom-fw-ramdisk
+
+[pkg_735-fw]
+description: Firmware for Snom D735
+description_fr: Firmware pour Snom D735
+version: 10.1.241.12
+files: 735-fw 735-ramdisk
+install: snom-fw-ramdisk
+
+[pkg_785-fw]
+description: Firmware for Snom D785
+description_fr: Firmware pour Snom D785
+version: 10.1.241.12
+files: 785-fw 785-ramdisk
+install: snom-fw-ramdisk
+
+[pkg_810-fw]
+description: Firmware for Snom D810
+description_fr: Firmware pour Snom D810
+version: 10.1.241.12
+files: 810-fw
+install: snom-fw
+
+[pkg_812-fw]
+description: Firmware for Snom D812
+description_fr: Firmware pour Snom D812
+version: 10.1.241.12
+files: 812-fw
+install: snom-fw
+
+[pkg_815-fw]
+description: Firmware for Snom D815
+description_fr: Firmware pour Snom D815
+version: 10.1.241.12
+files: 815-fw
+install: snom-fw
+
+[pkg_862-fw]
+description: Firmware for Snom D862
+description_fr: Firmware pour Snom D862
+version: 10.1.241.12
+files: 862-fw
+install: snom-fw
+
+[pkg_865-fw]
+description: Firmware for Snom D865
+description_fr: Firmware pour Snom D865
+version: 10.1.241.12
+files: 865-fw
+install: snom-fw
+
+[pkg_892-fw]
+description: Firmware for Snom D892
+description_fr: Firmware pour Snom D892
+version: 10.1.241.12
+files: 892-fw
+install: snom-fw
+
+[pkg_895-fw]
+description: Firmware for Snom D895
+description_fr: Firmware pour Snom D895
+version: 10.1.241.12
+files: 895-fw
+install: snom-fw
+
+[pkg_uxmd7c-fw]
+description: Firmware for Snom USB Extension Module UXM D7C
+description_fr: Micrologiciel pour module d'extension USB Snom UXM D7C
+version: 1.9.1
+files: uxmd7c-fw
+install: snom-fw
+
+[pkg_uxmd8c-fw]
+description: Firmware for Snom USB Extension Module UXM D8C
+description_fr: Micrologiciel pour module d'extension USB Snom UXM D8C
+version: 1.9.1
+files: uxmd8c-fw
+install: snom-fw
+
+[install_snom-fw]
+a-b: cp $FILE1 firmware/
+
+[install_snom-fw-ramdisk]
+a-b: cp $FILE1 $FILE2 firmware/
+
+[file_140-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD140-10.1.241.12-SIP-r.bin
+size: 49405152
+sha1sum: 9d85f8111b728a85efdb5491a2e17ccd4a034eb7
+
+[file_150-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD150-10.1.241.12-SIP-r.bin
+size: 49402704
+sha1sum: 3958ca34033bf0c9f96a006131ca295667d5e1cf
+
+[file_335-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD335-10.1.241.12-SIP-r.bin
+size: 45656160
+sha1sum: 1e2c3674e0ddb6167fc462f3304a24aaba2aaf1c
+
+[file_335-ramdisk]
+url: https://downloads.snom.com/fw/update/snomD335-ramdisk-chained-update-r.bin
+size: 10576
+sha1sum: 05bd4cc52704b045499a483ca5c4c0b9e53b225f
+
+[file_385-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD385-10.1.241.12-SIP-r.bin
+size: 45997408
+sha1sum: 0e13649db62170614a4b0e793082f8453f72de7e
+
+[file_385-ramdisk]
+url: https://downloads.snom.com/fw/update/snomD385-ramdisk-chained-update-r.bin
+size: 10576
+sha1sum: 83a71eb47053a92493e12efca50f99931e97cd94
+
+[file_713-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD713-10.1.241.12-SIP-r.bin
+size: 47347216
+sha1sum: 879927561908c14cd153d23167caa843a4306f7e
+
+[file_715-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snom715-10.1.241.12-SIP-r.bin
+size: 33733520
+sha1sum: 567c235b1c642689f90395ed8816e7900c9c0cb6
+
+[file_715-ramdisk]
+url: https://downloads.snom.com/fw/update/snom715-ramdisk-chained-update-r.bin
+size: 10576
+sha1sum: d83c4ca90e8c4eef7846e57d5ab45e0b77a51906
+
+[file_717-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD717-10.1.241.12-SIP-r.bin
+size: 48918160
+sha1sum: 2fa55cc450c67fb1f76e86e4aa73a869ccc2870c
+
+[file_717-ramdisk]
+url: https://downloads.snom.com/fw/update/snomD717-ramdisk-chained-update-r.bin
+size: 10576
+sha1sum: c95808aa03c5fc75cb3463d591a0dcb2544acaf0
+
+[file_735-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD735-10.1.241.12-SIP-r.bin
+size: 50397360
+sha1sum: 3f3c80be677abf5240d79e54ca2016a0770c7aea
+
+[file_735-ramdisk]
+url: https://downloads.snom.com/fw/update/snomD735-ramdisk-chained-update-r.bin
+size: 10576
+sha1sum: 16e43edc718484e0078cfa4fb5f04a5f7b0280e3
+
+[file_785-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD785-10.1.241.12-SIP-r.bin
+size: 48402336
+sha1sum: f7800975b965191d238bee4dca81645c2abe7de9
+
+[file_785-ramdisk]
+url: https://downloads.snom.com/fw/update/snomD785-ramdisk-chained-update-r.bin
+size: 10576
+sha1sum: 6714e446d539e733d5affeb3825fd4e894570fcf
+
+[file_810-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD810-10.1.241.12-SIP-r.swu
+size: 85164544
+sha1sum: ad5fafd955b069e55f1b727dcae95facb54cabea
+
+[file_812-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD812-10.1.241.12-SIP-r.swu
+size: 85851136
+sha1sum: 045709f594f4d66386d4851eed29ebb4f0a418df
+
+[file_815-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD815-10.1.241.12-SIP-r.swu
+size: 85851136
+sha1sum: 042425db299ab8ab6b5a3093303517bbd467771a
+
+[file_862-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD862-10.1.241.12-SIP-r.swu
+size: 158487040
+sha1sum: c4318ec25bd2f42f789c39e1ea25f97fb09454d6
+
+[file_865-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD865-10.1.241.12-SIP-r.swu
+size: 160397312
+sha1sum: a607e804903304018cb0f0f7faaada84cdf99bfc
+
+[file_892-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD892-10.1.241.12-SIP-r.swu
+size: 161788928
+sha1sum: cfdfbe6bd85a9c5f8c31b46746a7dc4eee0982d9
+
+[file_895-fw]
+url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD895-10.1.241.12-SIP-r.swu
+size: 149078016
+sha1sum: cdabe6b26be262ce8bc3939ed1dce157b09af0c4
+
+[file_uxmd7c-fw]
+url: https://downloads.snom.com/fw/d7c/snomD7C-1.9.1-r.bin
+size: 37917443
+sha1sum: 44ef82cdab71927faaec00875864f03b68611c9b
+
+[file_uxmd8c-fw]
+url: https://downloads.snom.com/fw/d8c/snomD8C-1.9.1-r.bin
+size: 67296003
+sha1sum: 9563cc25f26314b6653a5f556aa7d345b24bb078
