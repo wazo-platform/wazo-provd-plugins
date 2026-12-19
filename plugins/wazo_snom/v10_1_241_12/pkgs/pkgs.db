@@ -178,12 +178,12 @@ sha1sum: d83c4ca90e8c4eef7846e57d5ab45e0b77a51906
 [file_717-fw]
 url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD717-10.1.241.12-SIP-r.bin
 size: 48918160
-sha1sum: 2fa55cc450c67fb1f76e86e4aa73a869ccc2870c
+sha1sum: c95808aa03c5fc75cb3463d591a0dcb2544acaf0
 
 [file_717-ramdisk]
 url: https://downloads.snom.com/fw/update/snomD717-ramdisk-chained-update-r.bin
 size: 10576
-sha1sum: c95808aa03c5fc75cb3463d591a0dcb2544acaf0
+sha1sum: f4a38901837a52b14b9c3a21159708e2af346fca
 
 [file_735-fw]
 url: https://downloads.snom.com/fw/10.1.241.12/bin/snomD735-10.1.241.12-SIP-r.bin
