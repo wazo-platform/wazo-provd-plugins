@@ -1,9 +1,10 @@
-# Copyright 2021-2025 The Wazo Authors  (see the AUTHORS file)
+# Copyright 2021-2026 The Wazo Authors  (see the AUTHORS file)
 # SPDX-License-Identifier: GPL-3.0-or-later
 
 from __future__ import annotations
 
 from textwrap import dedent
+from typing import Any
 from unittest.mock import MagicMock, patch, sentinel
 
 import pytest
@@ -395,6 +396,40 @@ class TestPlugin:
                 for key in range(1, expansion_number + 1)
             ]
         )
+
+    @pytest.mark.parametrize(
+        'model, nb_linekeys',
+        [
+            ('T73U', 40),
+            ('T73W', 40),
+            ('T74U', 50),
+            ('T74W', 50),
+            ('T77U', 84),
+            ('T85W', 60),
+            ('T87W', 84),
+            ('T88W', 84),
+            ('T88V', 84),
+        ],
+    )
+    def test_expansion_module_keys_follow_phone_keys(
+        self, v87_plugin, model, nb_linekeys
+    ):
+        def speeddial(number):
+            return {'type': 'speeddial', 'value': number, 'label': number}
+
+        raw_config: dict[str, Any] = {
+            'funckeys': {
+                str(nb_linekeys): speeddial('last'),
+                str(nb_linekeys + 1): speeddial('first-exp'),
+            },
+            'sip_lines': {},
+        }
+        v87_plugin._add_fkeys({'model': model}, raw_config)
+
+        lines = raw_config['XX_fkeys'].splitlines()
+        assert f'linekey.{nb_linekeys}.value = last' in lines
+        assert 'expansion_module.1.key.1.value = first-exp' in lines
+        assert not any(line.startswith(f'linekey.{nb_linekeys + 1}.') for line in lines)
 
     def test_fkeys_with_exp40(self, v87_plugin):
         base_raw_config = {
